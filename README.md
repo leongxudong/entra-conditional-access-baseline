@@ -1,6 +1,9 @@
 # Microsoft Entra Conditional Access Baseline
 
-A lightweight portfolio project documenting practical Microsoft Entra Conditional Access baseline policies for identity security and Zero Trust-aligned access control.
+> **Status: SUPPORTING LAB / REFERENCE**  
+> Generic learning material retained to demonstrate identity-security reasoning. This is not a flagship project, tenant baseline, production configuration, or employer policy.
+
+A lightweight reference documenting practical Microsoft Entra Conditional Access baseline policies for identity security and Zero Trust-aligned access control.
 
 ## Project Purpose
 
@@ -40,16 +43,14 @@ entra-conditional-access-baseline/
 | Protect risky sign-ins | Apply stronger controls to higher-risk sessions |
 | Exclude break-glass accounts carefully | Preserve emergency access while reducing bypass risk |
 
-## Portfolio Value
-
-This project demonstrates:
+## What It Demonstrates
 
 - Identity security thinking
-- Microsoft-native security capability
+- Microsoft-native security familiarity
 - Zero Trust policy design
-- Practical governance and implementation planning
+- Governance and implementation planning
 - Awareness of operational exceptions and user impact
 
 ## Disclaimer
 
-This repository contains learning notes and generic baseline examples only. It does not contain tenant-specific configurations, employer policy, client information, or production screenshots.
+This repository contains learning notes and generic baseline examples only. It does not contain tenant-specific configurations, employer policy, client information, production screenshots, or internal standards.
